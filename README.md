@@ -44,3 +44,9 @@ You should see the following message on the console:
 Hello World! arduino_nicla_sense_me/nrf52832
 ```
 
+
+## Blinky example
+```bash
+west build --pristine -b arduino_nicla_sense_me zephyr/samples/drivers/led/is31fl3194
+west flash
+```
