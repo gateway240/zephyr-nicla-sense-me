@@ -24,16 +24,15 @@ See https://docs.zephyrproject.org/latest/boards/arduino/nicla_sense_me/doc/inde
 
 ### Hello World
 ```bash
-west build -b arduino_nicla_sense_me zephyr/samples/hello_world
+west build  --pristine -b arduino_nicla_sense_me zephyr/samples/hello_world
 west flash
 ```
 > NOTE: If there is a problem, check your udev rules
 
-Don't attempt to serial monitor and flash the board at the same time.
 Run a serial host program (in a second terminal) to connect with your board:
 
 ```bash
-picocom -D /dev/ttyACM0
+picocom -b 115200 /dev/ttyACM0
 ```
 > NOTE: exit picocom with Control-A followed by Control-X.
 
